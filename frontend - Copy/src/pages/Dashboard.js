@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import axios from 'axios';
+import Labprint from '../components/Labprint';
 
 const Dashboard = () => {
   // Hardcoded Static Data to guarantee it works instantly for your hackathon demo
@@ -184,7 +185,10 @@ const Dashboard = () => {
 
         </div>
       </div>
-
+      <div className="container">
+         {/* Existing Dashboard */}
+        <Labprint />
+      </div>
       {/* Floating Chat Trigger Button */}
       <button 
         onClick={() => setChatOpen(!chatOpen)}
@@ -238,5 +242,6 @@ const Dashboard = () => {
     </div>
   );
 };
+
 
 export default Dashboard;
